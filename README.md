@@ -80,3 +80,19 @@ A machine-learning-based project for predictive risk assessment of credit-invisi
 ## 🤝 Connect With Me
 
 - GitHub: https://github.com/vj-fullstack
+
+
+---
+
+## 📊 GitHub Statistics
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=vj-fullstack&show_icons=true&theme=tokyonight)
+
+## 💻 Most Used Languages
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=vj-fullstack&layout=compact&theme=tokyonight)
+
+## 🔥 Contribution Streak
+
+![GitHub Streak](https://streak-stats.demolab.com?user=vj-fullstack&theme=tokyonight)
+
